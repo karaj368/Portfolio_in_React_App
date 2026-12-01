@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Karaj Singh — Frontend &amp; React Developer</title>
+    <meta
+      name="description"
+      content="Karaj Singh is a Frontend &amp; React Developer with 4+ years of experience building high-performance, responsive web applications, e-commerce platforms and university portals."
+    />
+    <meta
+      name="keywords"
+      content="Karaj Singh, Frontend Developer, React Developer, JavaScript Developer, Tailwind CSS, Delhi NCR, Web Developer Portfolio"
+    />
+    <meta name="author" content="Karaj Singh" />
+    <meta name="theme-color" content="#f8fafc" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#060b16" media="(prefers-color-scheme: dark)" />
+    <link rel="canonical" href="https://portfolio-in-react-app.vercel.app/" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Karaj Singh — Portfolio" />
+    <meta property="og:title" content="Karaj Singh — Frontend &amp; React Developer" />
+    <meta
+      property="og:description"
+      content="4+ years building high-performance React interfaces, e-commerce platforms and university portals with a focus on speed, SEO and pixel-perfect responsive design."
+    />
+    <meta property="og:url" content="https://portfolio-in-react-app.vercel.app/" />
+    <meta property="og:locale" content="en_IN" />
+
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Karaj Singh — Frontend &amp; React Developer" />
+    <meta
+      name="twitter:description"
+      content="4+ years building high-performance React interfaces, e-commerce platforms and university portals."
+    />
+
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <script>
+      // Apply the saved (or system) theme before paint to prevent a flash.
+      ;(() => {
+        try {
+          const saved = localStorage.getItem('theme')
+          const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches
+          const dark = saved ? saved === 'dark' : prefersDark
+          document.documentElement.classList.toggle('dark', dark)
+          document.documentElement.style.colorScheme = dark ? 'dark' : 'light'
+        } catch {
+          /* no-op */
+        }
+      })()
+    </script>
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Karaj Singh",
+        "jobTitle": "Frontend & React Developer",
+        "email": "mailto:karajsingh368@gmail.com",
+        "telephone": "+91-8360954145",
+        "url": "https://portfolio-in-react-app.vercel.app/",
+        "address": {
+          "@type": "PostalAddress",
+          "addressRegion": "Delhi NCR",
+          "addressCountry": "IN"
+        },
+        "knowsAbout": [
+          "React.js",
+          "JavaScript",
+          "Node.js",
+          "Tailwind CSS",
+          "PHP",
+          "MySQL",
+          "WordPress",
+          "WooCommerce",
+          "Search Engine Optimization"
+        ],
+        "alumniOf": [
+          { "@type": "CollegeOrUniversity", "name": "Panjab University" },
+          { "@type": "EducationalOrganization", "name": "DCA — Diploma in Computer Application" }
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
